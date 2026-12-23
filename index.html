@@ -1,14 +1,1642 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cool Comfort Jamaica | Private Ride Booking</title><meta name="description" content="Request private transportation in Jamaica. Get a fare estimate and book your pickup through WhatsApp."><meta name="theme-color" content="#002b36"><style>
-:root{--navy:#002b36;--teal:#008080;--gold:#ffcc00}*{box-sizing:border-box}body{margin:0;font:16px Cambria,Georgia,serif;background:#eef5f5;color:var(--navy)}header{background:var(--navy);color:white;padding:28px 20px;text-align:center;border-bottom:4px solid var(--gold)}h1{margin:0;letter-spacing:2px}h1 span{color:var(--gold)}small{color:inherit}main{max-width:1000px;margin:24px auto;padding:0 16px}section{background:white;border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 4px 20px #002b3610}h2{margin-top:0}label{display:block;font-size:13px;font-weight:650;margin:12px 0 5px}input,select,button{font:inherit;padding:12px;border:1px solid #c9d8d8;border-radius:8px;width:100%}button{cursor:pointer;background:var(--teal);color:white;border:0;font-weight:700;margin-top:12px}button.gold{background:var(--gold);color:var(--navy)}button.secondary{background:#e6eeee;color:var(--navy)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.metric{background:#eef5f5;padding:16px;border-radius:10px}.metric b{display:block;font-size:24px}.muted{color:#526b70;font-size:13px}.error{color:#a32121}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:10px;text-align:left;border-bottom:1px solid #ddd}td button{padding:7px;margin:3px 0;font-size:12px}nav{display:flex;gap:10px;max-width:500px;margin:auto}nav button{width:auto;flex:1} [hidden]{display:none!important}a{color:var(--teal)}#map{height:230px;margin-top:12px;border-radius:10px}footer{text-align:center;padding:20px;color:#526b70}.scroll{overflow:auto} body{font-family:Cambria,Georgia,serif;background:#f5f6f8;color:#172d35}header{display:flex;justify-content:space-between;align-items:center;text-align:left;background:white;color:#002b36;padding:18px max(5vw,20px);border-bottom:1px solid #e1e6e8}h1{font-size:30px;letter-spacing:-1px}h1 span{color:#008080}.brand small{font-size:10px;letter-spacing:2px}nav{margin:0;align-items:center;gap:22px}nav button{margin:0;padding:10px 18px}nav a{text-decoration:none;white-space:nowrap}.hero{background:linear-gradient(115deg,#002b36,#00696c);color:white;padding:48px max(5vw,20px) 90px}.hero>div{max-width:1040px;margin:auto}.hero h2{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:14px 0}.hero p{font-size:19px;max-width:550px}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:bold;color:#008080}.hero .eyebrow,.trust{color:#ffdc67}main{max-width:850px;margin:-48px auto 30px;position:relative}section{padding:32px;border:1px solid #e0e5e8;border-radius:12px;box-shadow:0 12px 40px #002b3614}#admin{padding-top:70px}.bookinghead h2{font-size:32px;margin:8px 0}.bookinghead p{font-size:16px}.tripline{display:flex;align-items:center;gap:15px;margin:20px 0}.tripline label{margin:0}.tripline select{width:160px}.journey{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:15px}input,select{min-height:48px;background:white;border-color:#b9c8cd}input:focus,select:focus{outline:2px solid #008080;outline-offset:1px}.gps{background:none;color:#007676;text-align:left;padding:4px 0;margin:4px 0;font-size:14px}.routeoptions{margin:16px 0;color:#526b70;font-size:14px}.routeoptions summary{cursor:pointer}.farecard{display:flex;justify-content:space-between;align-items:center;background:#edf7f5;border:1px solid #b9ded6;margin:18px 0}.farecard b{font-size:36px;color:#006d66}.gold{min-height:54px;font-size:19px}.centered{text-align:center}h3{border-top:1px solid #e1e6e8;padding-top:20px}.pac-container{font-family:Cambria,Georgia,serif;border-radius:8px;box-shadow:0 8px 24px #002b3625}.pac-item{padding:9px;font-size:14px}.pac-item-query{font-size:15px}@media(max-width:600px){header{padding:14px}h1{font-size:24px}nav{gap:10px}nav a{font-size:14px}nav button{display:none}.journey{grid-template-columns:1fr}section{padding:20px}.hero{padding-top:32px}.grid{grid-template-columns:1fr 1fr}.grid>div{min-width:0}input,select{min-width:0}.bookinghead h2{font-size:28px}}</style>
-<header><div class="brand"><h1>Cool<span>Comfort</span></h1><small>JAMAICA PRIVATE TRANSPORT</small></div><nav><button onclick="document.getElementById('customer').scrollIntoView({behavior:'smooth'})">Book a ride</button><a href="https://wa.me/18763933246">Contact us</a></nav></header><div class="hero" id="hero"><div><span class="eyebrow">PRIVATE RIDES · JAMAICA</span><h2>Your journey.<br>Our priority.</h2><p>Book comfortable private transportation, wherever you need to go.</p><span class="trust">Premier &nbsp; • &nbsp; Punctual &nbsp; • &nbsp; Professional</span></div></div><main>
-<section id="customer"><div class="bookinghead"><span class="eyebrow">RESERVE YOUR RIDE</span><h2>Book your journey</h2><p class="muted">Enter your journey details for an instant fare estimate.</p></div><form id="booking"><div class="tripline"><label for="trip">Trip type</label><select id="trip"><option value="one">One way</option><option value="return">Round trip</option></select></div><div class="journey"><div class="location"><label for="pickup">Pickup location</label><input id="pickup" placeholder="Enter pickup address or landmark" autocomplete="off" required><button type="button" class="gps" onclick="gps()">◎ Use my current location</button></div><div class="location"><label for="destination">Drop-off location</label><input id="destination" placeholder="Where are you going?" autocomplete="off" required></div></div><div class="grid"><div><label for="start">Pickup date and time (Jamaica)</label><input id="start" type="datetime-local" required></div><div><label for="pax">Passengers</label><select id="pax"><option value="1">1 passenger</option><option value="2">2 passengers</option><option value="3">3 passengers</option><option value="4">4 passengers</option></select></div><div id="returnbox" hidden><label for="returntime">Return date and time</label><input id="returntime" type="datetime-local"></div></div><p id="routeinfo" class="muted" role="status">Select a suggested location to calculate your fare automatically.</p><div id="map" hidden></div><details class="routeoptions"><summary>Route details / manual estimate</summary><button type="button" class="secondary" onclick="route()">Calculate route again</button><div class="grid"><div><label for="km">Distance (km)</label><input id="km" type="number" min="0.1" step="0.1" required></div><div><label for="minutes">Driving time (minutes)</label><input id="minutes" type="number" min="1" required></div><div><label for="toll">Total tolls (JMD)</label><input id="toll" type="number" min="0" value="0"></div></div></details><div class="metric farecard"><div><small>Estimated total fare</small><b id="fare">J$0</b><small id="floor"></small></div><span>JMD</span></div><label for="offer">Your offer (optional)</label><input id="offer" type="number" min="0" step="1" placeholder="Enter your preferred fare"><h3>Your contact details</h3><div class="grid"><div><label for="name">Full name</label><input id="name" required autocomplete="name" placeholder="Full name"></div><div><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" required autocomplete="tel" placeholder="876 000 0000"></div></div><label for="notes">Additional instructions (optional)</label><input id="notes" placeholder="Landmark, luggage or special requests"><p id="bookingerror" class="error" role="alert"></p><button class="gold">Request pickup via WhatsApp →</button><p class="muted centered">No payment required to request a ride. Subject to driver confirmation.</p></form><p id="receipt" role="status"></p></section></main><footer>© 2026 Cool Comfort Jamaica</footer>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#002b36">
+<meta name="description" content="Book comfortable private transportation across Jamaica with Cool Comfort.">
+<title>Cool Comfort Jamaica | Private Ride Booking</title>
+
+<style>
+:root {
+    --navy: #002b36;
+    --teal: #008080;
+    --gold: #ffcc00;
+    --white: #ffffff;
+    --background: #f5f6f8;
+    --border: #d5dfe2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Cambria, Georgia, serif;
+    background: var(--background);
+    color: var(--navy);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: white;
+    padding: 18px max(5vw, 20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.brand h1 {
+    font-size: 30px;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.brand h1 span {
+    color: var(--teal);
+}
+
+.brand small {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+}
+
+nav button {
+    width: auto;
+    margin: 0;
+}
+
+.hero {
+    background: linear-gradient(115deg, #002b36, #00696c);
+    color: white;
+    padding: 48px max(5vw, 20px) 90px;
+}
+
+.hero-content {
+    max-width: 1040px;
+    margin: auto;
+}
+
+.hero h2 {
+    font-size: clamp(36px, 6vw, 66px);
+    line-height: 1.05;
+    margin: 14px 0;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 550px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: var(--teal);
+}
+
+.hero .eyebrow,
+.trust {
+    color: #ffdc67;
+}
+
+main {
+    max-width: 850px;
+    margin: -48px auto 30px;
+    padding: 0 16px;
+    position: relative;
+}
+
+.booking-card {
+    background: white;
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 43, 54, 0.08);
+}
+
+.booking-head h2 {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.muted {
+    color: #526b70;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 12px 0 6px;
+}
+
+input,
+select,
+button,
+textarea {
+    font-family: Cambria, Georgia, serif;
+    font-size: 16px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+input,
+select,
+textarea {
+    background: white;
+    color: var(--navy);
+    border: 1px solid #b9c8cd;
+    min-height: 48px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--teal);
+    outline-offset: 1px;
+}
+
+input[type="datetime-local"] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    background: var(--teal);
+    color: white;
+    font-weight: bold;
+    min-height: 44px;
+    margin-top: 12px;
+}
+
+button:hover {
+    opacity: 0.92;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.grid > div {
+    min-width: 0;
+}
+
+.trip-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.trip-line label {
+    margin: 0;
+}
+
+.trip-line select {
+    width: 160px;
+}
+
+.gps-button {
+    background: transparent;
+    color: var(--teal);
+    text-align: left;
+    padding: 5px 0;
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.secondary {
+    background: #e6eeee;
+    color: var(--navy);
+}
+
+#map {
+    width: 100%;
+    height: clamp(220px, 40vw, 340px);
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.route-options {
+    margin: 16px 0;
+    color: #526b70;
+    font-size: 14px;
+}
+
+.route-options summary {
+    cursor: pointer;
+}
+
+.fare-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #edf7f5;
+    border: 1px solid #b9ded6;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 18px 0;
+}
+
+.fare-card strong {
+    display: block;
+    font-size: 36px;
+    color: #006d66;
+    overflow-wrap: anywhere;
+}
+
+.booking-button {
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 19px;
+    min-height: 56px;
+    margin-top: 20px;
+}
+
+h3 {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+}
+
+.error {
+    color: #b42318;
+    font-size: 14px;
+}
+
+.centered {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    color: #526b70;
+    padding: 24px 15px;
+    font-size: 13px;
+}
+
+footer a {
+    color: var(--teal);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+#routeinfo {
+    overflow-wrap: anywhere;
+}
+
+.pac-container {
+    font-family: Cambria, Georgia, serif;
+    border-radius: 8px;
+    max-width: calc(100vw - 24px);
+    box-shadow: 0 8px 24px rgba(0, 43, 54, 0.15);
+    z-index: 10000 !important;
+}
+
+.pac-item {
+    padding: 10px;
+    min-height: 44px;
+    white-space: normal;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.pac-item-query {
+    font-size: 15px;
+}
+
+/* Mobile and small tablet layout */
+
+@media (max-width: 600px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+        padding: 16px;
+    }
+
+    .brand {
+        width: 100%;
+    }
+
+    .brand h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav button {
+        padding: 8px 14px;
+    }
+
+    .hero {
+        padding: 32px 20px 76px;
+    }
+
+    .hero h2 {
+        font-size: clamp(34px, 9vw, 48px);
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    main {
+        padding: 0 12px;
+        margin-top: -42px;
+    }
+
+    .booking-card {
+        padding: 18px;
+    }
+
+    .booking-head h2 {
+        font-size: 28px;
+    }
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .trip-line select {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .fare-card strong {
+        font-size: 30px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <h1>Cool<span>Comfort</span></h1>
+        <small>JAMAICA PRIVATE TRANSPORT</small>
+    </div>
+
+    <nav>
+        <button type="button"
+            onclick="document.getElementById('booking-section').scrollIntoView()">
+            Book a ride
+        </button>
+
+        <a href="https://wa.me/18763933246">
+            Contact us
+        </a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            PRIVATE RIDES · JAMAICA
+        </span>
+
+        <h2>
+            Your journey.<br>
+            Our priority.
+        </h2>
+
+        <p>
+            Book comfortable private transportation,
+            wherever you need to go.
+        </p>
+
+        <span class="trust">
+            Premier • Punctual • Professional
+        </span>
+
+    </div>
+</div>
+
+<main>
+
+<section class="booking-card" id="booking-section">
+
+    <div class="booking-head">
+        <span class="eyebrow">RESERVE YOUR RIDE</span>
+
+        <h2>Book your journey</h2>
+
+        <p class="muted">
+            Enter your journey details for an instant fare estimate.
+        </p>
+    </div>
+
+    <form id="booking">
+
+        <div class="trip-line">
+
+            <label for="trip">Trip type</label>
+
+            <select id="trip">
+                <option value="one">One way</option>
+                <option value="return">Round trip</option>
+            </select>
+
+        </div>
+
+        <div class="grid">
+
+            <div>
+                <label for="pickup">Pickup location</label>
+
+                <input
+                    type="text"
+                    id="pickup"
+                    placeholder="Enter pickup address or landmark"
+                    autocomplete="off"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="gps-button"
+                    onclick="getLocation()">
+                    ◎ Use my current location
+                </button>
+            </div>
+
+            <div>
+                <label for="destination">
+                    Drop-off location
+                </label>
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="Where are you going?"
+                    autocomplete="off"
+                    required
+                >
+            </div>
+
+        </div>
+
+        <div class="grid">
+
+            <div>
+                <label for="start">
+                    Pickup date and time (Jamaica)
+                </label>
+
+                <input
+                    type="datetime-local"
+                    id="start"
+                    required
+                >
+            </div>
+
+            <div>
+                <label for="pax">Passengers</label>
+
+                <select id="pax">
+                    <option value="1">1 passenger</option>
+                    <option value="2">2 passengers</option>
+                    <option value="3">3 passengers</option>
+                    <option value="4">4 passengers</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div id="returnbox" hidden>
+
+            <label for="returntime">
+                Return date and time
+            </label>
+
+            <input
+                type="datetime-local"
+                id="returntime"
+            >
+
+            <p class="muted">
+                Receive a 10% discount on round-trip fares.
+            </p>
+
+        </div>
+
+        <p id="routeinfo" class="muted" role="status">
+            Select your pickup and destination to calculate your fare.
+        </p>
+
+        <div id="map" hidden></div>
+
+        <details class="route-options">
+
+            <summary>
+                Route details / manual estimate
+            </summary>
+
+            <button
+                type="button"
+                class="secondary"
+                onclick="calculateRoute()">
+                Calculate route again
+            </button>
+
+            <div class="grid">
+
+                <div>
+                    <label for="km">Distance (km)</label>
+
+                    <input
+                        type="number"
+                        id="km"
+                        min="0.1"
+                        step="0.1"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="minutes">
+                        Driving time (minutes)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="minutes"
+                        min="1"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="toll">
+                        Total toll charges (JMD)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="toll"
+                        min="0"
+                        value="0"
+                    >
+                </div>
+
+            </div>
+
+        </details>
+
+        <div class="fare-card">
+
+            <div>
+                <small>Estimated total fare</small>
+
+                <strong id="fare">J$0</strong>
+
+                <small id="usd"></small>
+
+                <p id="floor" class="muted"></p>
+            </div>
+
+            <span>JMD</span>
+
+        </div>
+
+        <label for="offer">
+            Your preferred fare (optional)
+        </label>
+
+        <input
+            type="number"
+            id="offer"
+            min="0"
+            step="1"
+            placeholder="Enter your preferred fare"
+        >
+
+        <h3>Your contact details</h3>
+
+        <div class="grid">
+
+            <div>
+                <label for="name">Full name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full name"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div>
+                <label for="phone">Phone / WhatsApp</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="876 000 0000"
+                    autocomplete="tel"
+                    required
+                >
+            </div>
+
+        </div>
+
+        <label for="notes">
+            Additional instructions (optional)
+        </label>
+
+        <textarea
+            id="notes"
+            rows="3"
+            placeholder="Landmark, luggage or special requests"
+        ></textarea>
+
+        <p id="bookingerror" class="error" role="alert"></p>
+
+        <button type="submit" class="booking-button">
+            Request pickup via WhatsApp →
+        </button>
+
+        <p class="muted centered">
+            No payment required to request a ride.
+            Subject to driver confirmation.
+        </p>
+
+    </form>
+
+    <p id="receipt" role="status"></p>
+
+</section>
+
+</main>
+
+<footer>
+
+    <strong>Cool Comfort Jamaica</strong>
+
+    <p>Premier • Punctual • Professional</p>
+
+    <a href="https://wa.me/18763933246">
+        Contact us on WhatsApp
+    </a>
+
+    <p>© 2026 Cool Comfort Jamaica</p>
+
+</footer>
+
 <script>
-const $=id=>document.getElementById(id), money=n=>'J$'+Math.round(n).toLocaleString('en-JM');
-// Public browser key: restrict to your website domain and required Maps APIs in Google Cloud.
-const cfg={base:750,km:110,minute:0,discount:10,peak:15,night:25,negotiation:10,whatsapp:'18763933246',mapskey:'AIzaSyBZuIwI0J-NdnVMzachSB41NZsayKUuOMU'};
-let ds,dr,geo,routeVersion=0;
-function localDate(d){return new Date(d.getTime()-5*3600000).toISOString().slice(0,16)}$('start').min=localDate(new Date());$('start').value=localDate(new Date(Date.now()+3600000));function price(){let k=+$('km').value,m=+$('minutes').value,t=+$('toll').value||0;if(!(k>0&&m>0))return 0;let h=Number($('start').value.slice(11,13)),s=h>=22||h<5?cfg.night:((h>=7&&h<9)||(h>=16&&h<19)?cfg.peak:0);return Math.round((cfg.base+k*cfg.km+m*cfg.minute)*($('trip').value==='return'?2*(1-cfg.discount/100):1)*(1+s/100)+t)}function minimum(){return Math.ceil((price()-(+$('toll').value||0))*(1-cfg.negotiation/100)+(+$('toll').value||0))}function update(){ $('returnbox').hidden=$('trip').value!=='return';$('returntime').required=!$('returnbox').hidden;$('returntime').min=$('start').value;$('fare').textContent=money(price());$('floor').textContent=price()?'Minimum offer: '+money(minimum()):'Enter route details';}['km','minutes','toll','trip','start'].forEach(id=>$(id).addEventListener('input',update));['pickup','destination'].forEach(id=>$(id).addEventListener('input',()=>{routeVersion++;$('km').value='';$('minutes').value='';$('map').hidden=true;update()}));
-['pickup','destination'].forEach(id=>$(id).addEventListener('change',()=>{if(ds)route()}));
-function initMaps(){ds=new google.maps.DirectionsService();geo=new google.maps.Geocoder();let map=new google.maps.Map($('map'),{center:{lat:18.1,lng:-77.3},zoom:8});dr=new google.maps.DirectionsRenderer({map});['pickup','destination'].forEach(id=>new google.maps.places.Autocomplete($(id),{componentRestrictions:{country:'jm'}}).addListener('place_changed',route))}window.initMaps=initMaps;window.gm_authFailure=()=>{$('routeinfo').textContent='Location service unavailable. Enter route details manually.';};if(cfg.mapskey){let s=document.createElement('script');s.src='https://maps.googleapis.com/maps/api/js?key='+encodeURIComponent(cfg.mapskey)+'&libraries=places&callback=initMaps&loading=async';s.async=true;s.onerror=()=>$('routeinfo').textContent='Location service could not load. Use manual route details.';document.head.append(s)}else{$('routeinfo').textContent='Location suggestions are temporarily unavailable.';}function route(){if(!ds){$('routeinfo').textContent='Location service unavailable. Enter distance and duration manually.';return}if(!$('pickup').value||!$('destination').value)return;let v=++routeVersion;$('km').value='';$('minutes').value='';update();ds.route({origin:$('pickup').value,destination:$('destination').value,travelMode:'DRIVING'},(r,s)=>{if(v!==routeVersion)return;if(s!=='OK'){$('routeinfo').textContent='Route unavailable: '+s;return}let l=r.routes[0].legs[0];$('map').hidden=false;dr.setDirections(r);$('km').value=(l.distance.value/1000).toFixed(1);$('minutes').value=Math.ceil(l.duration.value/60);$('routeinfo').textContent=l.distance.text+' • '+l.duration.text;update()})}function gps(){if(!navigator.geolocation)return alert('Location unavailable');navigator.geolocation.getCurrentPosition(p=>{let loc={lat:p.coords.latitude,lng:p.coords.longitude};$('pickup').value=loc.lat+','+loc.lng;if(geo)geo.geocode({location:loc},(r,s)=>{if(s==='OK')$('pickup').value=r[0].formatted_address;route()});else route()},()=>alert('Location permission denied or unavailable'))}
-$('booking').addEventListener('invalid',e=>{if(e.target.closest('details'))e.target.closest('details').open=true},true);$('booking').onsubmit=e=>{e.preventDefault();let err=$('bookingerror');err.textContent='';let b={id:'CC-'+Array.from(crypto.getRandomValues(new Uint8Array(4)),x=>x.toString(16).padStart(2,'0')).join('').toUpperCase(),name:$('name').value,phone:$('phone').value,pickup:$('pickup').value,destination:$('destination').value,start:$('start').value,returntime:$('trip').value==='return'?$('returntime').value:'',pax:$('pax').value,km:+$('km').value,minutes:+$('minutes').value,fare:+$('offer').value||price(),notes:$('notes').value,status:'Pending'};if(+new Date(b.start+'-05:00')<Date.now())return err.textContent='Choose a future pickup time.';if(b.returntime&&+new Date(b.returntime+'-05:00')<+new Date(b.start+'-05:00')+b.minutes*60000)return err.textContent='Return must follow outbound arrival.';if(b.fare<minimum())return err.textContent='Offer is below '+money(minimum());let msg=`Cool Comfort Ride Request\nReference: ${b.id}\nName: ${b.name}\nPhone: ${b.phone}\nPickup: ${b.pickup}\nDestination: ${b.destination}\nDate/time: ${b.start}\nReturn: ${b.returntime||'No'}\nPassengers: ${b.pax}\nDistance: ${b.km} km\nOffer: ${money(b.fare)}\nNotes: ${b.notes}\nPlease confirm availability.\nhttps://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(b.pickup)}&destination=${encodeURIComponent(b.destination)}&travelmode=driving`;let url='https://wa.me/'+cfg.whatsapp+'?text='+encodeURIComponent(msg);$('receipt').replaceChildren(document.createTextNode('Request '+b.id+' prepared. Send the WhatsApp message to request confirmation. '));let a=document.createElement('a');a.href=url;a.textContent='Open WhatsApp';a.target='_blank';a.rel='noopener';$('receipt').append(a);window.open(url,'_blank','noopener')};
-update();</script></html>
+
+/* =========================================
+   BUSINESS CONFIGURATION
+========================================= */
+
+const CONFIG = {
+
+    BASE_FARE: 750,
+
+    RATE_PER_KM: 110,
+
+    RATE_PER_MINUTE: 0,
+
+    ROUND_TRIP_DISCOUNT: 10,
+
+    PEAK_SURCHARGE: 15,
+
+    NIGHT_SURCHARGE: 25,
+
+    MAX_NEGOTIATION: 10,
+
+    EXCHANGE_RATE: 156,
+
+    WHATSAPP_NUMBER: "18763933246",
+
+    GOOGLE_MAPS_KEY: "YOUR_GOOGLE_MAPS_API_KEY"
+
+};
+
+
+/* =========================================
+   GLOBAL VARIABLES
+========================================= */
+
+const $ = id => document.getElementById(id);
+
+let map;
+let directionsService;
+let directionsRenderer;
+let geocoder;
+
+let routeVersion = 0;
+let routeTimer;
+
+
+/* =========================================
+   JAMAICA DATE AND TIME
+========================================= */
+
+function jamaicaDate(date) {
+
+    return new Date(
+        date.getTime() - 5 * 3600000
+    ).toISOString().slice(0, 16);
+
+}
+
+$("start").min = jamaicaDate(new Date());
+
+$("start").value = jamaicaDate(
+    new Date(Date.now() + 3600000)
+);
+
+
+/* =========================================
+   CURRENCY FORMATTING
+========================================= */
+
+function money(amount) {
+
+    return "J$" + Math.round(amount)
+        .toLocaleString("en-JM");
+
+}
+
+
+/* =========================================
+   FARE CALCULATION
+========================================= */
+
+function calculateFare() {
+
+    const km = Number($("km").value);
+
+    const minutes = Number($("minutes").value);
+
+    const toll = Number($("toll").value) || 0;
+
+    if (!(km > 0 && minutes > 0)) {
+        return 0;
+    }
+
+    let fare =
+        CONFIG.BASE_FARE +
+        km * CONFIG.RATE_PER_KM +
+        minutes * CONFIG.RATE_PER_MINUTE;
+
+    const hour = Number(
+        $("start").value.slice(11, 13)
+    );
+
+    let surcharge = 0;
+
+    // Night service: 10 PM to 5 AM
+
+    if (hour >= 22 || hour < 5) {
+
+        surcharge = CONFIG.NIGHT_SURCHARGE;
+
+    }
+
+    // Peak service: 7–9 AM and 4–7 PM
+
+    else if (
+        (hour >= 7 && hour < 9) ||
+        (hour >= 16 && hour < 19)
+    ) {
+
+        surcharge = CONFIG.PEAK_SURCHARGE;
+
+    }
+
+    if ($("trip").value === "return") {
+
+        fare *= 2;
+
+        fare *= (
+            1 - CONFIG.ROUND_TRIP_DISCOUNT / 100
+        );
+
+    }
+
+    fare *= 1 + surcharge / 100;
+
+    fare += toll;
+
+    return Math.round(fare);
+
+}
+
+
+function minimumFare() {
+
+    const toll = Number($("toll").value) || 0;
+
+    const fare = calculateFare();
+
+    if (!fare) return 0;
+
+    return Math.ceil(
+
+        (fare - toll) *
+        (1 - CONFIG.MAX_NEGOTIATION / 100)
+        + toll
+
+    );
+
+}
+
+
+function updateFare() {
+
+    const isReturn =
+        $("trip").value === "return";
+
+    $("returnbox").hidden = !isReturn;
+
+    $("returntime").required = isReturn;
+
+    $("returntime").min = $("start").value;
+
+    const fare = calculateFare();
+
+    $("fare").textContent = money(fare);
+
+    $("usd").textContent = fare
+        ? "Approximately US$" +
+          (fare / CONFIG.EXCHANGE_RATE).toFixed(2)
+        : "";
+
+    $("floor").textContent = fare
+        ? "Minimum offer: " + money(minimumFare())
+        : "Enter your journey details.";
+
+}
+
+
+/* =========================================
+   GOOGLE MAPS INITIALIZATION
+========================================= */
+
+function initMaps() {
+
+    try {
+
+        directionsService =
+            new google.maps.DirectionsService();
+
+        geocoder =
+            new google.maps.Geocoder();
+
+        map = new google.maps.Map($("map"), {
+
+            center: {
+                lat: 18.1,
+                lng: -77.3
+            },
+
+            zoom: 8,
+
+            mapTypeControl: false,
+
+            streetViewControl: false,
+
+            fullscreenControl: true
+
+        });
+
+        directionsRenderer =
+            new google.maps.DirectionsRenderer({
+
+                map: map
+
+            });
+
+        const options = {
+
+            componentRestrictions: {
+                country: "jm"
+            },
+
+            fields: [
+                "formatted_address",
+                "geometry",
+                "place_id",
+                "name"
+            ]
+
+        };
+
+        const pickupAutocomplete =
+            new google.maps.places.Autocomplete(
+                $("pickup"),
+                options
+            );
+
+        const destinationAutocomplete =
+            new google.maps.places.Autocomplete(
+                $("destination"),
+                options
+            );
+
+        pickupAutocomplete.addListener(
+            "place_changed",
+            function () {
+
+                clearTimeout(routeTimer);
+
+                calculateRoute();
+
+            }
+        );
+
+        destinationAutocomplete.addListener(
+            "place_changed",
+            function () {
+
+                clearTimeout(routeTimer);
+
+                calculateRoute();
+
+            }
+        );
+
+        $("routeinfo").textContent =
+            "Select a suggested location to calculate your fare automatically.";
+
+    } catch (error) {
+
+        console.error(error);
+
+        $("routeinfo").textContent =
+            "Location services are unavailable. Please use the manual estimate.";
+
+    }
+
+}
+
+window.initMaps = initMaps;
+
+
+/* =========================================
+   GOOGLE MAPS AUTHORIZATION ERROR
+========================================= */
+
+window.gm_authFailure = function () {
+
+    directionsService = null;
+
+    geocoder = null;
+
+    $("map").hidden = true;
+
+    $("routeinfo").textContent =
+        "Location services are temporarily unavailable. Please enter your route details manually.";
+
+};
+
+
+/* =========================================
+   LOAD GOOGLE MAPS
+========================================= */
+
+function loadGoogleMaps() {
+
+    if (
+        !CONFIG.GOOGLE_MAPS_KEY ||
+        CONFIG.GOOGLE_MAPS_KEY ===
+        "YOUR_GOOGLE_MAPS_API_KEY"
+    ) {
+
+        $("routeinfo").textContent =
+            "Automatic location services require configuration. Manual estimates are available.";
+
+        return;
+
+    }
+
+    const script =
+        document.createElement("script");
+
+    script.src =
+        "https://maps.googleapis.com/maps/api/js" +
+        "?key=" +
+        encodeURIComponent(CONFIG.GOOGLE_MAPS_KEY) +
+        "&libraries=places" +
+        "&callback=initMaps" +
+        "&loading=async";
+
+    script.async = true;
+
+    script.onerror = function () {
+
+        $("routeinfo").textContent =
+            "Unable to load location services. Please use the manual estimate.";
+
+    };
+
+    document.head.appendChild(script);
+
+}
+
+
+/* =========================================
+   AUTOMATIC ROUTE CALCULATION
+========================================= */
+
+function calculateRoute() {
+
+    const pickup = $("pickup").value.trim();
+
+    const destination =
+        $("destination").value.trim();
+
+    if (!pickup || !destination) {
+        return;
+    }
+
+    if (!directionsService) {
+
+        $("routeinfo").textContent =
+            "Location service unavailable. Enter distance and driving time manually.";
+
+        return;
+
+    }
+
+    const version = ++routeVersion;
+
+    $("km").value = "";
+
+    $("minutes").value = "";
+
+    $("map").hidden = true;
+
+    updateFare();
+
+    $("routeinfo").textContent =
+        "Calculating your journey...";
+
+    directionsService.route({
+
+        origin: pickup,
+
+        destination: destination,
+
+        travelMode: "DRIVING"
+
+    }, function (result, status) {
+
+        if (version !== routeVersion) {
+            return;
+        }
+
+        if (status !== "OK") {
+
+            $("map").hidden = true;
+
+            $("routeinfo").textContent =
+                "Unable to calculate route (" +
+                status +
+                "). Try another location or use a manual estimate.";
+
+            return;
+
+        }
+
+        const leg = result.routes[0].legs[0];
+
+        $("km").value =
+            (leg.distance.value / 1000).toFixed(1);
+
+        $("minutes").value =
+            Math.ceil(leg.duration.value / 60);
+
+        $("map").hidden = false;
+
+        requestAnimationFrame(function () {
+
+            if (version !== routeVersion) return;
+
+            google.maps.event.trigger(
+                map,
+                "resize"
+            );
+
+            directionsRenderer.setDirections(
+                result
+            );
+
+        });
+
+        $("routeinfo").textContent =
+            leg.distance.text +
+            " • Estimated driving time: " +
+            leg.duration.text;
+
+        updateFare();
+
+    });
+
+}
+
+
+/* =========================================
+   GPS CURRENT LOCATION
+========================================= */
+
+function getLocation() {
+
+    if (
+        !navigator.geolocation ||
+        !window.isSecureContext
+    ) {
+
+        alert(
+            "GPS requires a secure HTTPS connection and location permission."
+        );
+
+        return;
+
+    }
+
+    $("routeinfo").textContent =
+        "Finding your current location...";
+
+    navigator.geolocation.getCurrentPosition(
+
+        function (position) {
+
+            const location = {
+
+                lat: position.coords.latitude,
+
+                lng: position.coords.longitude
+
+            };
+
+            routeVersion++;
+
+            $("km").value = "";
+
+            $("minutes").value = "";
+
+            $("map").hidden = true;
+
+            updateFare();
+
+            $("pickup").value =
+                location.lat + "," + location.lng;
+
+            if (geocoder) {
+
+                geocoder.geocode({
+
+                    location: location
+
+                }, function (results, status) {
+
+                    if (
+                        status === "OK" &&
+                        results.length
+                    ) {
+
+                        $("pickup").value =
+                            results[0].formatted_address;
+
+                    }
+
+                    $("routeinfo").textContent =
+                        "Pickup location detected.";
+
+                    calculateRoute();
+
+                });
+
+            } else {
+
+                $("routeinfo").textContent =
+                    "GPS coordinates detected. Manual route estimation is available.";
+
+                calculateRoute();
+
+            }
+
+        },
+
+        function () {
+
+            $("routeinfo").textContent =
+                "Location permission denied or unavailable.";
+
+            alert(
+                "Please enable location permission or enter your pickup address."
+            );
+
+        },
+
+        {
+
+            enableHighAccuracy: true,
+
+            timeout: 15000,
+
+            maximumAge: 60000
+
+        }
+
+    );
+
+}
+
+
+/* =========================================
+   INPUT EVENT LISTENERS
+========================================= */
+
+[
+    "km",
+    "minutes",
+    "toll",
+    "trip",
+    "start"
+].forEach(function (id) {
+
+    $(id).addEventListener(
+        "input",
+        updateFare
+    );
+
+});
+
+
+[
+    "pickup",
+    "destination"
+].forEach(function (id) {
+
+    $(id).addEventListener(
+        "input",
+        function () {
+
+            routeVersion++;
+
+            clearTimeout(routeTimer);
+
+            $("km").value = "";
+
+            $("minutes").value = "";
+
+            $("map").hidden = true;
+
+            $("routeinfo").textContent =
+                "Select your location or calculate the route.";
+
+            updateFare();
+
+        }
+    );
+
+    $(id).addEventListener(
+        "change",
+        function () {
+
+            if (directionsService) {
+
+                clearTimeout(routeTimer);
+
+                routeTimer = setTimeout(
+                    calculateRoute,
+                    300
+                );
+
+            }
+
+        }
+    );
+
+});
+
+
+/* =========================================
+   BOOKING REFERENCE
+========================================= */
+
+function bookingReference() {
+
+    const bytes =
+        crypto.getRandomValues(
+            new Uint8Array(4)
+        );
+
+    return "CC-" +
+        Array.from(
+            bytes,
+            value => value.toString(16)
+                .padStart(2, "0")
+        ).join("").toUpperCase();
+
+}
+
+
+/* =========================================
+   BOOKING VALIDATION
+========================================= */
+
+$("booking").addEventListener(
+
+    "invalid",
+
+    function (event) {
+
+        const details =
+            event.target.closest("details");
+
+        if (details) {
+            details.open = true;
+        }
+
+    },
+
+    true
+
+);
+
+
+/* =========================================
+   WHATSAPP BOOKING
+========================================= */
+
+$("booking").addEventListener(
+
+    "submit",
+
+    function (event) {
+
+        event.preventDefault();
+
+        const error = $("bookingerror");
+
+        error.textContent = "";
+
+        const pickup =
+            $("pickup").value.trim();
+
+        const destination =
+            $("destination").value.trim();
+
+        const start = $("start").value;
+
+        const isReturn =
+            $("trip").value === "return";
+
+        const returnTime = isReturn
+            ? $("returntime").value
+            : "";
+
+        const name = $("name").value.trim();
+
+        const phone = $("phone").value.trim();
+
+        const passengers = $("pax").value;
+
+        const distance = Number($("km").value);
+
+        const minutes =
+            Number($("minutes").value);
+
+        const notes = $("notes").value.trim();
+
+        const suggestedFare = calculateFare();
+
+        const offeredFare = $("offer").value !== ""
+            ? Number($("offer").value)
+            : suggestedFare;
+
+        const reference = bookingReference();
+
+        if (
+            !pickup ||
+            !destination ||
+            !start ||
+            !name ||
+            !phone
+        ) {
+
+            error.textContent =
+                "Please complete all required booking details.";
+
+            return;
+
+        }
+
+        if (
+            new Date(start + "-05:00").getTime()
+            <= Date.now()
+        ) {
+
+            error.textContent =
+                "Please select a future pickup date and time.";
+
+            return;
+
+        }
+
+        if (isReturn) {
+
+            const outboundArrival =
+                new Date(start + "-05:00").getTime()
+                + minutes * 60000;
+
+            const returnTimestamp =
+                new Date(returnTime + "-05:00").getTime();
+
+            if (
+                !returnTime ||
+                returnTimestamp < outboundArrival
+            ) {
+
+                error.textContent =
+                    "Return time must be after the estimated outbound arrival.";
+
+                return;
+
+            }
+
+        }
+
+        if (!(suggestedFare > 0)) {
+
+            error.textContent =
+                "Please calculate your journey before booking.";
+
+            return;
+
+        }
+
+        if (offeredFare < minimumFare()) {
+
+            error.textContent =
+                "Your offer is below the minimum fare of " +
+                money(minimumFare()) + ".";
+
+            return;
+
+        }
+
+        const mapsUrl =
+            "https://www.google.com/maps/dir/?api=1" +
+            "&origin=" +
+            encodeURIComponent(pickup) +
+            "&destination=" +
+            encodeURIComponent(destination) +
+            "&travelmode=driving";
+
+        const message =
+
+            "*COOL COMFORT RIDE REQUEST*\n\n" +
+
+            "*Reference:* " + reference + "\n" +
+
+            "*Customer:* " + name + "\n" +
+
+            "*Phone:* " + phone + "\n\n" +
+
+            "*Pickup:* " + pickup + "\n" +
+
+            "*Destination:* " + destination + "\n" +
+
+            "*Pickup date/time:* " +
+            start.replace("T", " ") + "\n" +
+
+            "*Passengers:* " + passengers + "\n" +
+
+            "*Round trip:* " +
+            (isReturn ? "Yes" : "No") + "\n" +
+
+            "*Return date/time:* " +
+            (returnTime
+                ? returnTime.replace("T", " ")
+                : "Not applicable") + "\n\n" +
+
+            "*Distance:* " + distance + " km\n" +
+
+            "*Estimated duration:* " +
+            minutes + " minutes\n" +
+
+            "*Suggested fare:* " +
+            money(suggestedFare) + "\n" +
+
+            "*Customer offer:* " +
+            money(offeredFare) + "\n\n" +
+
+            "*Additional instructions:* " +
+            (notes || "None") + "\n\n" +
+
+            "*View route:*\n" + mapsUrl + "\n\n" +
+
+            "Please confirm availability.";
+
+        const whatsappUrl =
+
+            "https://wa.me/" +
+
+            CONFIG.WHATSAPP_NUMBER +
+
+            "?text=" +
+
+            encodeURIComponent(message);
+
+        const receipt = $("receipt");
+
+        receipt.replaceChildren(
+
+            document.createTextNode(
+
+                "Booking request " +
+                reference +
+                " prepared. Send the WhatsApp message to request confirmation. "
+
+            )
+
+        );
+
+        const link =
+            document.createElement("a");
+
+        link.href = whatsappUrl;
+
+        link.target = "_blank";
+
+        link.rel = "noopener noreferrer";
+
+        link.textContent = "Open WhatsApp";
+
+        receipt.appendChild(link);
+
+        window.open(
+
+            whatsappUrl,
+
+            "_blank",
+
+            "noopener,noreferrer"
+
+        );
+
+    }
+
+);
+
+
+/* =========================================
+   START WEBSITE
+========================================= */
+
+updateFare();
+
+loadGoogleMaps();
+
+</script>
+
+</body>
+</html>
